@@ -5,23 +5,23 @@
 class Udl < Formula
   desc "Single Go binary replacing Sonarr + Radarr + NZBGet for Usenet-based media automation"
   homepage "https://github.com/jokull/udl"
-  version "0.3.0"
+  version "0.4.0"
   license "MIT"
 
   depends_on "par2"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/jokull/udl/releases/download/v0.3.0/udl_0.3.0_darwin_amd64.tar.gz"
-      sha256 "8d40b2b6e15ae2ee9f52b662515ecfdeef17588975179a3d68f17b401f5d3bd1"
+      url "https://github.com/jokull/udl/releases/download/v0.4.0/udl_0.4.0_darwin_amd64.tar.gz"
+      sha256 "d255c03e8cb3df6e7e12a9d32956766c5b97011c737e81c83d4112036f9ef65a"
 
       define_method(:install) do
         bin.install "udl"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/jokull/udl/releases/download/v0.3.0/udl_0.3.0_darwin_arm64.tar.gz"
-      sha256 "26e218945bf263e35e0dc05b28daaddf46cccf80872f42d54bf6cb8ea023dea3"
+      url "https://github.com/jokull/udl/releases/download/v0.4.0/udl_0.4.0_darwin_arm64.tar.gz"
+      sha256 "58b38cd9b7bc884a55dae3bbab2336c4b30a8fd18c01206d371a91a49e401853"
 
       define_method(:install) do
         bin.install "udl"
@@ -31,15 +31,15 @@ class Udl < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jokull/udl/releases/download/v0.3.0/udl_0.3.0_linux_amd64.tar.gz"
-      sha256 "01033830c2cb870a4bdc2203057a3ead62ed3c379c31be2dfbef6896aabed8eb"
+      url "https://github.com/jokull/udl/releases/download/v0.4.0/udl_0.4.0_linux_amd64.tar.gz"
+      sha256 "f3e9c8183c02f441d976bc5543a09cf617b9153135fc85a23474abd237137f78"
       define_method(:install) do
         bin.install "udl"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/jokull/udl/releases/download/v0.3.0/udl_0.3.0_linux_arm64.tar.gz"
-      sha256 "5e167c9e095530d0b80a89b970a1988f0649f0149ce210c3d2559621b3b5d0ad"
+      url "https://github.com/jokull/udl/releases/download/v0.4.0/udl_0.4.0_linux_arm64.tar.gz"
+      sha256 "4a222609516c0932ae93e7b0534b4653235b32e4b59ff6213a41d7d380a5ad68"
       define_method(:install) do
         bin.install "udl"
       end
